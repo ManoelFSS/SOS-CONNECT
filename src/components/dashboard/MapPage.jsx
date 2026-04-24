@@ -241,7 +241,7 @@ export default function MapPage() {
         </div>
       </div>
 
-      <div className="flex-1 bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden relative min-h-[400px]">
+      <div className="flex-1 bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden relative min-h-[400px] h-[500px] md:h-auto">
         {isLoading && (
           <div className="absolute inset-0 z-[1000] bg-white/80 flex items-center justify-center">
             <Loader2 className="animate-spin text-blue-600 w-12 h-12" />
@@ -250,7 +250,12 @@ export default function MapPage() {
         <MapContainer
           center={mapCenter}
           zoom={10}
-          style={{ height: "100%", width: "100%", zIndex: 0 }}
+          style={{
+            height: "100%",
+            width: "100%",
+            minHeight: "400px",
+            zIndex: 0,
+          }}
         >
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'

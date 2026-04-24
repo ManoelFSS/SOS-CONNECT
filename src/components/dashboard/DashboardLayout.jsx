@@ -40,9 +40,7 @@ export default function DashboardLayout({ children }) {
           >
             <Menu size={24} />
           </button>
-          <span className="font-black text-slate-900 tracking-tight">
-            SOS Rio Grande
-          </span>
+         
         </div>
         {userEmail && (
           <div className="w-9 h-9 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600">
